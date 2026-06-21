@@ -56,7 +56,7 @@ const OutputCard = ({ content, loading, onClear, onCopy, isCopying }) => {
                 <Sparkles className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-indigo-400 animate-pulse" size={20} />
               </div>
               <div className="space-y-2">
-                <p className="text-white font-medium">Claude is thinking...</p>
+                <p className="text-white font-medium">Thinking...</p>
                 <p className="text-xs text-gray-500 font-mono tracking-tighter">Analyzing input data • Optimizing for ATS • Polishing tone</p>
               </div>
             </motion.div>
