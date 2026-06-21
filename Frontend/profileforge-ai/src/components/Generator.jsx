@@ -41,7 +41,7 @@ const Generator = () => {
     try {
       // Backend URL (Abhi localhost, deployment ke baad Render URL)
       const response = await axios.post(
-        "https://profileforge-ai-7fdt.onrender.com/api/generate-profile", 
+        "https://profileforge-ai-7fdt.onrender.com/api/v1/profile/generate", 
         formData
       );
 
