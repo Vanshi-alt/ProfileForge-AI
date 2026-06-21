@@ -41,7 +41,7 @@ const Generator = () => {
     try {
       // Backend URL (Abhi localhost, deployment ke baad Render URL)
       const response = await axios.post(
-        "http://localhost:5000/api/v1/profile/generate", 
+        "https://profileforge-ai-7fdt.onrender.com/api/generate-profile", 
         formData
       );
 
@@ -162,7 +162,7 @@ const Generator = () => {
                 {loading ? (
                   <>
                     <Cpu className="animate-spin" size={20} />
-                    Processing with Claude...
+                    Processing ...
                   </>
                 ) : (
                   <>
