@@ -69,8 +69,7 @@ const Generator = () => {
             The Generator
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            Fill in your details and let our AI-tuned Claude model craft your 
-            professional identity.
+            Fill in your details and let our AI-tuned model craft your professional identity.
           </p>
         </div>
 
